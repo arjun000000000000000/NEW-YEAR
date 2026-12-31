@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A New Year Letter ❤️</title>
+<style>
+:root{--gold:#f5d58a;--pink:#ffb6c8;--ink:#291b2b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#40204f 0%,#17152f 48%,#080d20 100%);overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.65;animation:twinkle 2.5s infinite ease-in-out alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(.45)}}
+.wrap{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:38px 16px}
+.scene{width:min(720px,100%);text-align:center}
+.kicker{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif}
+h1{font-size:clamp(38px,8vw,66px);line-height:1.05;margin:15px 0 10px;color:#ffe4a6;text-shadow:0 0 22px #f4b95b66}
+.sub{color:#e7d9ee;font-size:17px;margin:0 0 32px}
+.envelope-button{border:0;background:none;color:inherit;cursor:pointer;padding:0;display:block;margin:0 auto;transition:transform .25s}
+.envelope-button:hover{transform:translateY(-5px)}
+.envelope{position:relative;width:min(290px,75vw);height:185px;margin:0 auto 16px;background:linear-gradient(145deg,#f7c9d5,#d77c9a);border-radius:8px;box-shadow:0 18px 55px #0008;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49.5%,#fbe0e5 50%,transparent 50.5%),linear-gradient(-35deg,transparent 49.5%,#efb2c2 50%,transparent 50.5%);border-radius:8px}
+.flap{position:absolute;left:0;top:0;width:100%;height:100%;background:#f9dce2;clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .9s ease;z-index:3}
+.seal{position:absolute;z-index:4;left:50%;top:52%;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;background:#a92f58;color:#fff;display:grid;place-items:center;font-size:21px;box-shadow:0 3px 10px #78304b88;transition:opacity .3s}
+.paper{position:absolute;left:7%;width:86%;height:150px;bottom:7px;background:#fff9ed;border-radius:5px;z-index:2;transition:transform .9s ease;box-shadow:0 2px 9px #6b3b4a44}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .paper{transform:translateY(-115px)}
+.open .seal{opacity:0}
+.tap{font:13px Arial,sans-serif;letter-spacing:.08em;color:#f6dce5}
+.letter{display:none;text-align:left;margin:30px auto 0;background:linear-gradient(145deg,#fffaf0,#f8e9e6);color:var(--ink);padding:clamp(23px,5vw,46px);border-radius:14px;box-shadow:0 22px 80px #0008;line-height:1.8;font-size:17px;animation:appear 1s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+.letter h2{text-align:center;color:#a43b60;font-size:clamp(25px,5vw,34px);margin:0 0 22px}
+.letter p{margin:0 0 17px}
+.heart{text-align:center;font-size:25px;color:#c04b70;margin-top:20px}
+.footer{margin-top:25px;color:#d7c8e6;font:12px Arial,sans-serif;letter-spacing:.12em}
+.confetti{position:fixed;top:-15px;z-index:5;pointer-events:none;animation:fall linear forwards;font-size:18px}
+@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
+button:focus-visible{outline:3px solid #ffe4a6;outline-offset:7px;border-radius:12px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main class="wrap"><div class="scene">
+<div class="kicker">A little note for you</div>
+<h1>Happy New Year ✨</h1>
+<p class="sub">A new year, a little hope, and a message from my heart.</p>
+<button class="envelope-button" id="open" aria-label="Open your New Year letter">
+  <div class="envelope" id="envelope"><div class="paper"></div><div class="flap"></div><div class="seal">♥</div></div>
+  <div class="tap" id="tap">TAP TO OPEN YOUR LETTER</div>
+</button>
+<article class="letter" id="letter">
+<h2>Happiest New Yearrr! ❤️</h2>
+<p>I hope this year lets you do all the things that make your heart the happiest. May all the positivity find its way into your life and may you find a lot of reasons to smile. I hope you stay healthy eat well and sleep peacefully. May you surround yourself with people who get happy seeing you grow as a better person. and one more last wish I hope you become even more admirable this year although I already seem to have a lot of reasons to admire you.</p>
+<p>Im sorry if you ever felt unhappy because of me or if you ever felt that I was being too controlling. Trust me I never wanted to control you or restrict you from doing anything. I want you to achieve your dreams explore life make your own decisions and become everything you have ever wished to be. Ill always support every single one of your dreams no matter how big they are. I never want you to feel that you have to give up something because of me.</p>
+<p>And lastly thank you and Also Im sorry for being too available for you sometimes. I hope my constant presence never made you feel uncomfortable or took away your personal space. I was just genuinely happy to be there for you. I dont know what this year has planned for you but I really really hope this year treats you beautifully. I hope you get everything you have been wishing for achieve all your dreams find happiness in the smallest things and never lose your beautiful smile. You deserve all the happiness in this world. ❤️</p>
+<div class="heart">With warmth, ❤️</div>
+</article>
+<div class="footer">MAY YOUR YEAR BE FULL OF BEAUTIFUL MOMENTS</div>
+</div></main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<75;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.2+Math.random()*.7;stars.appendChild(s)}
+let opened=false;
+document.getElementById('open').addEventListener('click',()=>{
+ if(opened)return;opened=true;
+ document.getElementById('envelope').classList.add('open');
+ document.getElementById('tap').textContent='YOUR LETTER IS OPENING…';
+ setTimeout(()=>{document.getElementById('letter').style.display='block';document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});document.getElementById('tap').textContent='A MESSAGE FROM THE HEART';burst()},850);
+});
+function burst(){const symbols=['✦','✧','♥','✨','❋'];for(let i=0;i<48;i++){const e=document.createElement('span');e.className='confetti';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(3+Math.random()*3)+'s';e.style.color=['#ffe2a0','#ffc1d2','#fff'][i%3];document.body.appendChild(e);setTimeout(()=>e.remove(),6500)}}
+</script>
+</body>
+</html>
